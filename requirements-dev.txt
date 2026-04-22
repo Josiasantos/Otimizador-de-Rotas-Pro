@@ -1,0 +1,27 @@
+# Development Requirements
+# Install with: uv pip install -r requirements-dev.txt
+
+# Main dependencies (from requirements.txt)
+streamlit>=1.0.0
+pandas>=2.0.0
+folium>=0.20.0
+geopy>=2.4.0
+streamlit-folium>=0.15.0
+openpyxl>=3.0.0
+
+# Development tools
+pytest>=7.0.0                    # Testing framework
+pytest-cov>=4.0.0               # Coverage reports
+black>=23.0.0                   # Code formatter
+flake8>=6.0.0                   # Linter
+pylint>=2.17.0                  # Code analysis
+mypy>=1.0.0                     # Type checking
+pre-commit>=3.0.0               # Git hooks
+
+# Documentation
+sphinx>=5.0.0                   # Documentation generator
+sphinx-rtd-theme>=1.0.0         # ReadTheDocs theme
+
+# Debugging
+ipython>=8.0.0                  # Enhanced Python shell
+ipdb>=0.13.0                    # IPython debugger
